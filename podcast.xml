@@ -6,6 +6,12 @@
     <description>An audiobook reading of A.M.S.A.T., the memoirs of Robert (Bobby) Loder, in 19 chapters.</description>
     <language>en-gb</language>
     <itunes:author>Robert (Bobby) Loder</itunes:author>
+    <itunes:image href="https://raw.githubusercontent.com/CraggGit/AMSAT-Audiobook/main/cover.jpg"/>
+    <image>
+      <url>https://raw.githubusercontent.com/CraggGit/AMSAT-Audiobook/main/cover.jpg</url>
+      <title>A.M.S.A.T. - The Memoirs of Robert (Bobby) Loder</title>
+      <link>https://github.com/CraggGit/AMSAT-Audiobook</link>
+    </image>
     <itunes:type>serial</itunes:type>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Society &amp; Culture">
